@@ -1,0 +1,5 @@
+<map id="elasticlient::Client::SSLOption" name="elasticlient::Client::SSLOption">
+<area shape="rect" id="Node000001" title="Options to setup SSL for client connection." alt="" coords="5,98,145,143"/>
+<area shape="rect" id="Node000002" href="$structelasticlient_1_1Client_1_1ClientOption.html" title="Abstract class for various options passed to Client constructor." alt="" coords="5,5,145,50"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="77,64,78,99,72,97,73,68"/>
+</map>

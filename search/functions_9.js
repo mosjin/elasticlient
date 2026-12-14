@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['updatedocument',['updateDocument',['../classelasticlient_1_1SameIndexBulkData.html#a406f481ed2242252d1306b7d708455a6',1,'elasticlient::SameIndexBulkData']]]
+  ['remove_0',['remove',['../classelasticlient_1_1Client.html#a1e27ce1366068b2438d1b5b3073f3d41',1,'elasticlient::Client']]]
 ];

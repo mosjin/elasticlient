@@ -1,0 +1,15 @@
+<map id="elasticlient::Client::ClientOption" name="elasticlient::Client::ClientOption">
+<area shape="rect" id="Node000001" title="Abstract class for various options passed to Client constructor." alt="" coords="5,152,145,197"/>
+<area shape="rect" id="Node000002" href="$structelasticlient_1_1Client_1_1ClientOptionValue.html" title=" " alt="" coords="206,32,364,93"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="124,141,191,103,217,92,213,95,194,107,127,146"/>
+<area shape="rect" id="Node000005" href="$structelasticlient_1_1Client_1_1ClientOptionValue.html" title="Helper class holding single value for ClientOption implementations." alt="" coords="193,117,377,162"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="159,158,195,154,190,156,161,163"/>
+<area shape="rect" id="Node000006" href="$structelasticlient_1_1Client_1_1ProxiesOption.html" title="Proxies option for client connection." alt="" coords="215,187,354,231"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="160,186,217,197,212,198,161,191"/>
+<area shape="rect" id="Node000007" href="$structelasticlient_1_1Client_1_1SSLOption.html" title="Options to setup SSL for client connection." alt="" coords="215,256,354,301"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="125,203,194,241,222,255,217,255,191,246,123,208"/>
+<area shape="rect" id="Node000003" href="$structelasticlient_1_1Client_1_1ConnectTimeoutOption.html" title="The connection timeout [ms] for client." alt="" coords="425,5,604,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="378,46,427,40,422,42,379,51"/>
+<area shape="rect" id="Node000004" href="$structelasticlient_1_1Client_1_1TimeoutOption.html" title="The timeout [ms] setting for client connection." alt="" coords="445,75,584,119"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="378,74,447,86,442,87,379,79"/>
+</map>

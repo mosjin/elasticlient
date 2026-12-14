@@ -1,0 +1,5 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$classelasticlient_1_1Scroll.html" title="Class for use of Elasticsearch Scroll API." alt="" coords="5,5,143,33"/>
+<area shape="rect" id="Node000001" href="$classelasticlient_1_1ScrollByScan.html" title="Class for use of Elasticsearch Scroll API with deprecated scan option." alt="" coords="191,5,376,33"/>
+<area shape="poly" id="edge13_Node000000_Node000001" title=" " alt="" coords="158,17,193,19,187,19,158,22"/>
+</map>

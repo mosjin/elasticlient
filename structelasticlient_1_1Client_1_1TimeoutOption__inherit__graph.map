@@ -1,0 +1,7 @@
+<map id="elasticlient::Client::TimeoutOption" name="elasticlient::Client::TimeoutOption">
+<area shape="rect" id="Node000001" title="The timeout [ms] setting for client connection." alt="" coords="14,208,154,252"/>
+<area shape="rect" id="Node000002" href="$structelasticlient_1_1Client_1_1ClientOptionValue.html" title=" " alt="" coords="5,98,163,160"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="86,173,87,208,81,206,82,178"/>
+<area shape="rect" id="Node000003" href="$structelasticlient_1_1Client_1_1ClientOption.html" title="Abstract class for various options passed to Client constructor." alt="" coords="14,5,154,50"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="85,63,87,98,81,97,83,68"/>
+</map>
